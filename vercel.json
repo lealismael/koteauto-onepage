@@ -3,6 +3,9 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/avise-me", "destination": "https://app.koteauto.com.br/avise-me", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/koteauto.jpg",
