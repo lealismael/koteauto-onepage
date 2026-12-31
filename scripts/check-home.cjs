@@ -10,8 +10,19 @@ for(const size of [{width:1440,height:810},{width:390,height:844},{width:360,hei
  await page.goto(url); await page.waitForTimeout(150); assert.equal(await page.locator('.lab').count(),0);
  await page.screenshot({path:`${output}/home-${size.width}.png`});
  const notice = page.locator('.hero-copy a[href="/avise-me"]');
+ assert.equal(await notice.count(), 1);
+ assert.equal(await page.locator('.nav a[href="/avise-me"]').innerText(), 'Quero ser avisado');
  const box = await notice.boundingBox();
- assert(box && box.height >= 44 && box.y + box.height <= size.height, 'link da lista acessível na abertura');
+ assert(box && box.height >= 44 && box.width >= 44 && box.x + box.width <= size.width && box.y + box.height <= size.height, 'área de toque do link da lista');
+ for (const selector of ['.skip', '.brand', '.nav a[href="/avise-me"]']) {
+   await page.keyboard.press('Tab');
+   assert(await page.locator(selector).evaluate(el => el.matches(':focus-visible') && getComputedStyle(el).outlineStyle !== 'none'), selector);
+ }
+ // O Enter deve abrir a lista mesmo quando a animação está ativa.
+ await page.route(url + '/avise-me', route => route.fulfill({ contentType: 'text/html', body: 'OK' }));
+ await page.keyboard.press('Enter');
+ await page.waitForURL(url + '/avise-me', { timeout: 3000 });
+ await page.goto(url);
  await page.locator('.cta').click(); await page.waitForFunction(()=>document.documentElement.dataset.travel==='done');
  assert.equal(await page.locator('.intro').getAttribute('aria-hidden'),'false'); assert.equal(await page.evaluate(()=>document.activeElement.tagName),'H2');
  const timing=await page.evaluate(()=>document.documentElement.dataset.travelMs); assert(Number(timing)>=1700&&Number(timing)<2400,timing);

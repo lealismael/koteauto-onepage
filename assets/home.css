@@ -40,18 +40,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .brand img{display:block;width:184px;height:auto}
 .footer-brand img{display:block;width:190px;max-width:100%;height:auto;margin-bottom:20px}
 @media(max-width:700px){.brand img{width:152px}}
-.nl{color:#EEEAE3;font-size:13px}
+.nl{display:inline-flex;align-items:center;min-height:44px;color:#EEEAE3;font-size:13px}
 .hc{max-width:760px;margin:clamp(24px,7svh,80px) auto 0}
 .eyebrow{margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lcopper)}
 .hero h1{font-size:clamp(30px,5vw,60px);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;color:#FFFDF9}
 .hero p.sup{font-size:clamp(17px,2vw,20px);line-height:1.55;color:#EEEAE3;max-width:32em;margin:0 auto 26px}
 .cta,.notify{display:inline-flex;align-items:center;gap:.6em;min-height:46px;padding:12px 24px;border-radius:8px;background:var(--green);color:#fff;border:1px solid #94B4AA;font-weight:700;text-decoration:none}
 .cta:hover,.notify:hover{background:var(--hover)}
-.opening-note a:focus-visible,.cta:focus-visible,.brand:focus-visible,.nl:focus-visible{outline-color:var(--lcopper)}
-.opening-note{font-size:14px;line-height:1.45;margin:10px auto 0;color:#fffdf9;text-shadow:0 1px 4px #111}
-.opening-note a{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px;color:var(--lcopper);font-weight:700;text-underline-offset:4px}
-@media(max-width:520px){.opening-note{margin-top:18px}.opening-note a{display:flex;width:fit-content;margin:auto}}
-@media(max-height:650px){.hc{margin-top:14px}.nav{padding-block:14px}.hero p.sup{margin-bottom:16px}}
+.cta:focus-visible,.brand:focus-visible,.nl:focus-visible{outline-color:var(--lcopper)}
 @media(max-width:700px){.hero{background:#202220}.cw{top:56svh}.car{opacity:.88}.pic{-webkit-mask-image:radial-gradient(closest-side,#000 40%,transparent 100%);mask-image:radial-gradient(closest-side,#000 40%,transparent 100%)}}
 
 .intro{background:var(--paper);padding:clamp(48px,8vw,88px) 0 24px}
