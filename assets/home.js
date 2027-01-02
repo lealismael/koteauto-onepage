@@ -169,7 +169,7 @@
   addEventListener('scroll', howKick, { passive: true });
   addEventListener('resize', howKick);
   addEventListener('load', () => { measure(); kick(); });
-  // ---- viagem até "Como funciona": só após clique explícito no botão ou no menu ----
+  // ---- viagem até "Como funciona": só após clique no botão ou no link intermediário ----
   // A cena continua derivada da posição real do scroll; aqui só movemos a janela, quadro a quadro.
   const TRAVEL_MS = 1800;
   const easeInOut = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
@@ -217,7 +217,7 @@
     const h = intro.querySelector('h2'); h.tabIndex = -1; h.focus({preventScroll:true});
     history.replaceState(null, '', '#como-funciona');
   });
-  [cta, $('.nl'), cue].forEach(a => a.addEventListener('click', onAnchorClick));
+  [cta, cue].forEach(a => a.addEventListener('click', onAnchorClick));
   // qualquer gesto do usuário interrompe a viagem (sem preventDefault)
   ['wheel', 'touchstart'].forEach(ev => addEventListener(ev, () => cancelTravel(), { passive: true }));
   addEventListener('keydown', e => { if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(e.key)) cancelTravel(); });

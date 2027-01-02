@@ -4,7 +4,7 @@
 
 ## Situação atual
 
-O site é institucional. Não há cadastro público, solicitação ou envio de propostas, nem negociação disponíveis aqui. A aplicação está em outro projeto e não foi publicada para acesso público.
+A plataforma está em desenvolvimento. Ainda não há contas, solicitações, propostas ou negociação. Consumidores podem deixar o e-mail para saber da abertura, em koteauto.com.br/avise-me. Lojas de Santa Catarina e de Curitiba podem manifestar interesse por e-mail.
 
 ## Funcionamento previsto
 
@@ -22,7 +22,7 @@ Os exemplos usam dados fictícios. A entrada em dinheiro é adicional ao usado. 
 - [Avaliação do usado](https://www.koteauto.com.br/avaliacao-do-usado): FIPE como referência, preparação e exemplo de comparação da troca.
 - [Orçamento](https://www.koteauto.com.br/quanto-de-carro-consigo-comprar): dinheiro, usado líquido, financiamento e simulação com premissas explícitas.
 - [Para concessionárias](https://www.koteauto.com.br/para-concessionarias): solicitações com contexto e participação futura.
-- [Privacidade e dados](https://www.koteauto.com.br/privacidade-e-dados): aviso do site institucional, sem cadastro público ou analytics de terceiros.
+- [Privacidade e dados](https://www.koteauto.com.br/privacidade-e-dados): aviso sobre a lista de avisos, o contato de lojas e a navegação, sem analytics de terceiros.
 - [Perguntas frequentes](https://www.koteauto.com.br/perguntas-frequentes): dúvidas sobre o projeto e a comparação de propostas.
 
 ## Contato
